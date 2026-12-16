@@ -1,3 +1,10 @@
+## [2.0.2](https://github.com/gravitee-io/gravitee-resource-auth-provider-inline/compare/2.0.1...2.0.2) (2026-12-16)
+
+
+### Bug Fixes
+
+* **inline-auth:** reject a missing password ([cc60de1](https://github.com/gravitee-io/gravitee-resource-auth-provider-inline/commit/cc60de1a3a3d57cf87302d554ba8ff56422ce63e))
+
 ## [2.0.1](https://github.com/gravitee-io/gravitee-resource-auth-provider-inline/compare/2.0.0...2.0.1) (2026-09-22)
 
 
